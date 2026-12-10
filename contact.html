@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+        }
+        .navbar{
+            background-color: rgb(17, 17, 44);
+            color: rgb(16, 106, 154);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            padding-left: 87px;
+            color: rgb(70, 207, 125);
+            font-size: 30px;
+            position:sticky;
+            top: 0;
+            margin: -10px;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+       
+        
+        .nav-links a {
+            color: white;
+            font-size: 18px;
+        }
+
+        a{
+            text-decoration: none;
+        }
+        .connect{
+            background-color:rgb(246, 246, 246);
+            height: auto;
+            width: auto;
+            padding: 25px;
+            margin: -10px;
+        }
+        #intro{
+            font-size: 18px;
+            padding-left: 65px;
+        }
+        .touch{
+            height: auto;
+            width:auto;
+            display: flex;
+            flex-direction: row;
+            padding-left: 65px;
+          
+        }
+        #block1{
+            background-color:rgb(246, 246, 246);
+            width: auto;
+            height: auto ;
+            font-size: 20px;
+            padding-right: 60px;
+        }
+        #block2{
+            background-color: white;
+            width: auto;
+            height: auto;
+            padding: 20px;
+            font-size: 20px;
+            border-radius: 20px;
+
+        }
+        button{
+            background-color: rgb(23, 188, 100);
+            height: auto;
+            width: auto;
+            font-size: 15.8px;
+            text-decoration: solid;
+            border-radius: 10px;
+            text-align: center;
+            padding: 10px;
+        }
+        #name{
+            border-radius: 7px;
+            width: 387px;
+            height: 25px;
+            
+        }
+        #email{
+            border-radius: 7px;
+            width: 387px;
+            height: 25px;
+
+        }
+        .submit-btn{
+            border-radius: 7px;
+
+        }
+        textarea{
+             border-radius: 7px;
+
+        }
+        .footer{
+            background-color: rgb(17, 17, 44);
+            height: 100px;
+            width: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            padding-top: 30px;
+
+        }
+        .foot{
+            color: rgb(70, 207, 125);
+            font-size: 30px;
+            padding-left: 60px;
+        }
+        .footer p {
+            padding-left: 60px;
+        }
+        .text{
+            color: white;
+        }
+        .foot span{
+            color: white;
+            font-size: 18px;
+            
+        }
+    </style>
+</head>
+<body>
+     <header class="navbar"Name ="Aarna.dev"><b>Aarna.Dev</b>
+        <nav class = "nav-links">
+            <a href="main.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projectpart.html">Projects</a>
+            <a href="achieve.html">Achievements</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="connect">
+        <div id="intro">
+            <h2>
+                <b>Let's Connect! ✉️</b>
+            </h2>
+            <p>Have an idea or want to talk about technology? Say hello!</p>
+        </div>
+        <div class="touch">
+            <div id="block1">
+                <h2>
+                    <b>Get in Touch</b>
+                </h2>  
+                    <p>📧 aarna@example.com<br>
+                       📍 My hometown<br>
+                       💡 Open to creative project idea<br><br>
+                       I enjoy meeting people who love learning, building, and sharing ideas.
+           
+                    </p>
+            </div>
+            <div id="block2">
+                <h3>Send a Message</h3>
+                <div class="form">
+                    <form>
+                        <label for="name">
+                            <b>Your Name</b>
+                        </label><br>
+                        <input type="text" name="name" id="name"><br><br>
+
+                        <label for ="email">
+                            <b>Your Email</b>
+                        </label><br>
+                        <input type="email" name="email" id="email"><br><br>
+
+                        <label for ="feedback">
+                            <b>Your Message</b>
+                        </label><br>
+                        <textarea name="message" rows="4" cols="50" >
+                            Type Here...
+                        </textarea><br><br>
+
+                        <button type="submit" class="submit-btn">Send Message ✉️</button>
+
+                    </form>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="foot"><b>Aarna.dev</b><br>
+            <span>
+                Turning ideas into reality.
+            </span>
+        </div><br>
+        <div class="text">Made with ❤️ using HTML & CSS | © 2026</div>
+    </div>  
+
+    
+</body>
+</html>
